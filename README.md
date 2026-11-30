@@ -11,7 +11,7 @@
 
 <br />
 
-<a href="https://t.me/qexus" title="Telegram: @qexus"><img src="./assets/hud/telegram.svg" width="30" height="30" alt="Telegram @qexus" /></a> &nbsp; <a href="https://qexus.github.io/" title="Website: qexus.github.io"><img src="./assets/hud/web.svg" width="30" height="30" alt="Website and contact: qexus.github.io" /></a>
+<a href="https://t.me/qexus" title="Telegram: @qexus"><img src="https://cdn.simpleicons.org/telegram/26A5E4" width="30" height="30" alt="Telegram @qexus" /></a> &nbsp; <a href="https://qexus.github.io/" title="Website: qexus.github.io"><img src="./assets/email-icon.svg" width="30" height="30" alt="Website and contact: qexus.github.io" /></a>
 
 <sub>✉️ reserout [at] gmail [dot] com</sub>
 
@@ -27,18 +27,18 @@ I'm building this GitHub space as a public lab for experiments and future projec
 
 ## `> current_focus`
 
-- <img src="./assets/hud/ai.svg" width="24" height="24" alt="AI" align="middle" /> **Local AI & LLMs** — running models on personal devices, studying inference and fine-tuning.
-- <img src="./assets/hud/linux.svg" width="24" height="24" alt="Linux" align="middle" /> **Linux & IT fundamentals** — command line, networking, and system administration.
-- <img src="./assets/hud/automation.svg" width="24" height="24" alt="Automation" align="middle" /> **Industrial automation** — exploring PLC programming and OpenPLC.
-- <img src="./assets/hud/hardware.svg" width="24" height="24" alt="Hardware" align="middle" /> **Hardware experiments** — learning through small devices and practical projects.
-- <img src="./assets/hud/creative.svg" width="24" height="24" alt="Creative development" align="middle" /> **Creative development** — design, web ideas, and digital storytelling.
+- 🤖 **Local AI & LLMs** — running models on personal devices, studying inference and fine-tuning.
+- 🐧 **Linux & IT fundamentals** — command line, networking, and system administration.
+- ⚙️ **Industrial automation** — exploring PLC programming and OpenPLC.
+- 🛠️ **Hardware experiments** — learning through small devices and practical projects.
+- 🎨 **Creative development** — design, web ideas, and digital storytelling.
 
 ## `> my_toolbox`
 
 **Learning and experimenting with**
 
 <p>
-  <img src="./assets/hud/toolbox.svg" alt="Technology icons: Linux, Git, GitHub, Python, VS Code, HTML, CSS, JavaScript" />
+  <img src="https://skillicons.dev/icons?i=linux,git,github,python,vscode,html,css,js&theme=dark" alt="Technology icons: Linux, Git, GitHub, Python, VS Code, HTML, CSS, JavaScript" />
 </p>
 
 <sub>These icons represent subjects I'm learning or exploring — not a claim of professional proficiency in every tool.</sub>
@@ -47,20 +47,20 @@ I'm building this GitHub space as a public lab for experiments and future projec
 
 | Area | What I'm working toward |
 |:--|:--|
-| <img src="./assets/hud/ai.svg" width="24" height="24" alt="AI" align="middle" /> **AI Lab** | Local model experiments, evaluation, and practical AI workflows |
-| <img src="./assets/hud/linux.svg" width="24" height="24" alt="Linux" align="middle" /> **IT / Linux Lab** | Small reproducible system administration exercises |
-| <img src="./assets/hud/factory.svg" width="24" height="24" alt="Industrial" align="middle" /> **Automation Lab** | PLC logic, simulation, and industrial automation fundamentals |
-| <img src="./assets/hud/hardware.svg" width="24" height="24" alt="Hardware" align="middle" /> **Hardware Lab** | Useful tools and experiments for compact devices |
+| 🧠 **AI Lab** | Local model experiments, evaluation, and practical AI workflows |
+| 🖥️ **IT / Linux Lab** | Small reproducible system administration exercises |
+| 🏭 **Automation Lab** | PLC logic, simulation, and industrial automation fundamentals |
+| 🎛️ **Hardware Lab** | Useful tools and experiments for compact devices |
 
 
 ## `> projects`
 
 | Project | What it is | Live |
 |:--|:--|:--|
-| <img src="./assets/hud/web.svg" width="24" height="24" alt="Web" align="middle" /> [qexus.github.io](https://github.com/qexus/qexus.github.io) | Portfolio hub, sitemap, shared i18n/fonts, uptime &amp; browser QA (Playwright, Lighthouse) | [qexus.github.io](https://qexus.github.io/) |
-| <img src="./assets/hud/fish.svg" width="24" height="24" alt="Fisheries" align="middle" /> [fisheries](https://github.com/qexus/fisheries) | Norway fisheries: public registries, 12-lesson academy, RU/FR/UA, weekly data pipeline in GitHub Actions | [/fisheries/](https://qexus.github.io/fisheries/) |
-| <img src="./assets/hud/canada.svg" width="24" height="24" alt="Canada" align="middle" /> [fisheries-ca](https://github.com/qexus/fisheries-ca) | Canada edition: CFIA / DFO open data, Job Bank snapshots, offline CV &amp; application tracker | [/fisheries-ca/](https://qexus.github.io/fisheries-ca/) |
-| <img src="./assets/hud/factory.svg" width="24" height="24" alt="Industrial" align="middle" /> [manac](https://github.com/qexus/manac) | Independent career guide for Manac, Saint-Georges (QC), RU/FR/UA | [/manac/](https://qexus.github.io/manac/) |
+| 🌐 [qexus.github.io](https://github.com/qexus/qexus.github.io) | Portfolio hub, sitemap, shared i18n/fonts, uptime &amp; browser QA (Playwright, Lighthouse) | [qexus.github.io](https://qexus.github.io/) |
+| 🐟 [fisheries](https://github.com/qexus/fisheries) | Norway fisheries: public registries, 12-lesson academy, RU/FR/UA, weekly data pipeline in GitHub Actions | [/fisheries/](https://qexus.github.io/fisheries/) |
+| 🍁 [fisheries-ca](https://github.com/qexus/fisheries-ca) | Canada edition: CFIA / DFO open data, Job Bank snapshots, offline CV &amp; application tracker | [/fisheries-ca/](https://qexus.github.io/fisheries-ca/) |
+| 🏭 [manac](https://github.com/qexus/manac) | Independent career guide for Manac, Saint-Georges (QC), RU/FR/UA | [/manac/](https://qexus.github.io/manac/) |
 
 <sub>All sites are static, privacy-first (no accounts, data stays in the browser) and ship with CSP, automated content/security tests and CI.</sub>
 
