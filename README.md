@@ -11,9 +11,7 @@
 
 <br />
 
-<a href="https://t.me/qexus" title="Telegram: @qexus"><img src="https://cdn.simpleicons.org/telegram/26A5E4" width="30" height="30" alt="Telegram @qexus" /></a> &nbsp; <a href="https://qexus.github.io/" title="Website: qexus.github.io"><img src="./assets/email-icon.svg" width="30" height="30" alt="Website and contact: qexus.github.io" /></a>
-
-<sub>✉️ reserout [at] gmail [dot] com</sub>
+<a href="https://t.me/qexus" title="Telegram: @qexus"><img src="./assets/contact-telegram.svg" width="132" height="44" alt="Telegram" /></a> &nbsp; <a href="mailto:reserout@gmail.com" title="Send an email"><img src="./assets/contact-email.svg" width="132" height="44" alt="Email" /></a>
 
 </div>
 
