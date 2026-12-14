@@ -59,7 +59,7 @@ I'm building this GitHub space as a public lab for experiments and future projec
 | 🐟 [fisheries](https://github.com/qexus/fisheries) | Norway fisheries: public registries, 12-lesson academy, RU/FR/UA, weekly data pipeline in GitHub Actions | [/fisheries/](https://qexus.github.io/fisheries/) |
 | 🍁 [fisheries-ca](https://github.com/qexus/fisheries-ca) | Canada edition: CFIA / DFO open data, Job Bank snapshots, offline CV &amp; application tracker | [/fisheries-ca/](https://qexus.github.io/fisheries-ca/) |
 | 🏭 [manac](https://github.com/qexus/manac) | Independent career guide for Manac, Saint-Georges (QC), RU/FR/UA | [/manac/](https://qexus.github.io/manac/) |
-| 💬 [QEXUS Messenger](https://github.com/qexus/chat) | Self-hosted retro messenger inspired by early ICQ, with numeric UINs and web push | [Open chat](https://chat.qexus.org/) |
+| 💬 [Chat](https://github.com/qexus/chat) | Self-hosted retro messenger inspired by early ICQ, with numeric UINs and web push | [Open chat](https://chat.qexus.org/) |
 
 <sub>All sites are static, privacy-first (no accounts, data stays in the browser) and ship with CSP, automated content/security tests and CI.</sub>
 
